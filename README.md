@@ -64,50 +64,71 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Crypto Tracker
+CoinStats is a comprehensive cryptocurrency portfolio tracker that aggregates data from exchanges, wallets, and DeFi platforms. It provides real‑time price updates, portfolio performance analytics, and tools for tracking NFTs, staking, and earnings across over 120 blockchains. Users can connect multiple accounts, view profit‑loss calculations, and access a suite of calculators for crypto profits, impermanent loss, and more, all via a unified dashboard and public API.
 
-**Areas:** Cryptocurrency · Public APIs
+**Areas:** Cryptocurrency · Public APIs · Crypto Tracker · API · DeFi · NFT · Exchange Integration - Cryptocurrency - Public APIs
 
 ## CoinStats on APIs.io
 
 Everything profiled for CoinStats is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/coinstats/](https://apis.io/providers/coinstats/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [CoinStats](https://apis.io/apis/coinstats/coinstats/) — Crypto Tracker
+- [CoinStats API](https://apis.io/apis/coinstats/coinstats-api/) — CoinStats API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-11); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [CoinStats API Rules](https://apis.io/rules/coinstats/coinstats-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Coinstats Domain Security](https://apis.io/security/coinstats/coinstats-domain-security/)
-- [Coinstats Vulnerability Disclosure](https://apis.io/security/coinstats/coinstats-vulnerability-disclosure/)
+- [CoinStats Domain Security](https://apis.io/security/coinstats/coinstats-domain-security/)
+- [CoinStats Vulnerability Disclosure](https://apis.io/security/coinstats/coinstats-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [CoinStats Plans Pricing](https://apis.io/plans/coinstats/coinstats-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://coinstats.app)
+- [Documentation](https://help.coinstats.app/)
+- [Getting started](http://help.coinstats.app/en/collections/763377-getting-started)
+- [Pricing](https://openapi.coinstats.app/pricing)
+- [Support](https://help.coinstats.app/en/)
 - [Blog](https://coinstats.app/blog/feed/)
+- [Security](https://www.postman.com/security/vulnerability-reporting/)
+- [Trust centre](https://coinstats.app/connect/trust/)
+- [Terms of service](https://coinstats.app/terms/)
+- [Privacy policy](https://coinstats.app/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 7.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.7** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 55.4 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 11.9 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.7** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -123,13 +144,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
